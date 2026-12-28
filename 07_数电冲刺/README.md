@@ -1,6 +1,6 @@
 # 数电冲刺
 
-[返回总目录](../README.md)　 · 　11 个主题　 · 　22 份 PDF
+[在网站查看本分区 →](https://yanyann.top/fzu/#digital-sprint)　 · 　[返回总目录](../README.md)　 · 　11 个主题　 · 　22 份 PDF
 
 先看小题和卡诺图，再做组合、时序及转换题。Verilog 单列为拓展练习。
 

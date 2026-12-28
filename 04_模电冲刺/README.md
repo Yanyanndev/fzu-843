@@ -1,6 +1,6 @@
 # 模电冲刺
 
-[返回总目录](../README.md)　 · 　9 个主题　 · 　18 份 PDF
+[在网站查看本分区 →](https://yanyann.top/fzu/#analog-sprint)　 · 　[返回总目录](../README.md)　 · 　9 个主题　 · 　18 份 PDF
 
 用小题找薄弱点，再按专题限时练习。把错题按读图、列式和计算三类标记。
 

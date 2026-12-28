@@ -1,10 +1,27 @@
 # 福大 843 · 电子技术基础
 
+**[在线打开福大 843 资料库 →](https://yanyann.top/fzu/)**　·　[试卷快速下载](https://yanyann.top/#fzu)
+
+手机和电脑都可以直接打开，无需登录。搜索年份、题型或知识点即可预览和下载单份 PDF。勾选「只看题解配套」，可以把题目和解答放在一起核对。
+
+| 想找什么 | 直达资料页 |
+|:--|:--|
+| 2026 年初试 | [考试大纲](https://yanyann.top/fzu/#start-01) · [留白卷、原卷、订正答案与逐题讲解](https://yanyann.top/fzu/#start-02) |
+| 2027 年模拟卷和解答 | [卷一](https://yanyann.top/fzu/#start-03) · [卷二](https://yanyann.top/fzu/#start-04) · [卷三](https://yanyann.top/fzu/#start-05) · [卷四](https://yanyann.top/fzu/#start-06) · [卷五](https://yanyann.top/fzu/#start-07) |
+| 模拟电子技术 | [分章讲义](https://yanyann.top/fzu/#analog) · [专题强化](https://yanyann.top/fzu/#analog-practice) · [冲刺练习](https://yanyann.top/fzu/#analog-sprint) |
+| 数字电子技术 | [分章讲义](https://yanyann.top/fzu/#digital) · [专题强化](https://yanyann.top/fzu/#digital-practice) · [冲刺练习](https://yanyann.top/fzu/#digital-sprint) |
+| 综合练习 | [课后作业与讲题](https://yanyann.top/fzu/#homework) · [期末卷与题库](https://yanyann.top/fzu/#exams) |
+| 复试准备 | [2023–2025 届复试回忆](https://yanyann.top/fzu/#interview) · [复试专题与面试准备](https://yanyann.top/fzu/#semiconductor) |
+
+**福大考研辅导咨询**　羊羊学长 · 电话 **13055558288**。咨询具体题目时，带上试卷年份、卷次和题号，方便一起核对。
+
+## 关于这份资料
+
 羊羊学长整理的福州大学考研辅导资料。从模电、数电的分章课件和专题练习，到初试整卷与复试回忆，按复习顺序编排。共 **200 份 PDF**，覆盖 **132 个主题**，其中 **56 组**可直接对照题目和解答。
 
 > **仅供本人学习，请勿转发、转载或售卖。** 原资料保留各自的出处与署名。本站为个人整理，历届回忆、模拟题和参考解答均供练习使用，报考要求请核对当年学院通知。
 
-## 从这里开始
+## 在 GitHub 查看原文件
 
 | 当前需要 | 直接打开 |
 |:--|:--|

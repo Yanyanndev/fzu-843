@@ -1,6 +1,6 @@
 # 模电强化
 
-[返回总目录](../README.md)　 · 　12 个主题　 · 　24 份 PDF
+[在网站查看本分区 →](https://yanyann.top/fzu/#analog-practice)　 · 　[返回总目录](../README.md)　 · 　12 个主题　 · 　24 份 PDF
 
 先独立画出等效电路，标好参考方向和已知量，再打开同一行的解答核对。
 

@@ -1,6 +1,6 @@
 # 数电强化
 
-[返回总目录](../README.md)　 · 　18 个主题　 · 　35 份 PDF
+[在网站查看本分区 →](https://yanyann.top/fzu/#digital-practice)　 · 　[返回总目录](../README.md)　 · 　18 个主题　 · 　35 份 PDF
 
 先列真值表或状态表，再化简、画图。时序电路要同时检查时钟边沿、复位条件和初态。
 
