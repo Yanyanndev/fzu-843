@@ -1,0 +1,15 @@
+# Only the published library belongs here.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/index.html
+!/catalog.json
+!/checksums.sha256
+!/assets/
+!/assets/*.css
+!/assets/*.js
+!/assets/*.svg
+!/[0-9][0-9]_*/
+!/[0-9][0-9]_*/README.md
+!/[0-9][0-9]_**/*.pdf
